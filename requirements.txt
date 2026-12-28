@@ -1,3 +1,7 @@
+
+# frontend library
+streamlit
+
 # utilities
 numpy 
 pandas
@@ -23,5 +27,9 @@ segno
 #image dealing library
 pillow
 
-# frontend library
-streamlit
+
+# edit or update audio files
+librosa
+
+# audio feature extraction(embeddings nikalta hai)
+resemblyzer
