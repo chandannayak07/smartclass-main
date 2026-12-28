@@ -4,6 +4,7 @@ from src.screens.home_screen import home_screen
 from src.screens.student_screen import student_screen
 from src.screens.teacher_screen import teacher_screen
 from src.ui.base_layout import style_base_layout,style_background_home
+from src.components.dialog_auto_enroll import auto_enroll_dialog
 def main():
     st.set_page_config(
         page_title='SmartClass - making attendance faster using AI'
